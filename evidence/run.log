@@ -1,0 +1,252 @@
+=== 环境 ===
+v26.10.0
+11.19.1
+=== 构建 ===
+
+> task-21431-solution@1.0.0 build
+> vite build
+
+[36mvite v6.4.6 [32mbuilding SSR bundle for production...[36m[39m
+transforming...
+18:42:36 [vite-plugin-svelte] src/routes/+page.svelte:39:8 Using `on:submit` to listen to the submit event is deprecated. Use the event attribute `onsubmit` instead
+https://svelte.dev/e/event_directive_deprecated
+37: <main>
+38:   <h1>工单台账（Nest.js + Angular 缺陷修复参考解）</h1>
+39:   <form on:submit|preventDefault={createItem}>
+                                                 ^
+40:     <input aria-label="标题" bind:value={title} placeholder="工单标题" maxlength="80" />
+41:     <select aria-label="优先级" bind:value={priority}>
+18:42:36 [vite-plugin-svelte] src/routes/+page.svelte:53:44 Using `on:click` to listen to the click event is deprecated. Use the event attribute `onclick` instead
+https://svelte.dev/e/event_directive_deprecated
+51:       <li>
+52:         <strong>{item.title}</strong> [{item.priority}] ({item.status}) — {item.id}
+53:         {#if item.status === 'open'}<button on:click={() => advance(item.id, 'doing')}>开始</button>{/if}
+                                                                                          ^
+54:         {#if item.status !== 'done'}<button on:click={() => advance(item.id, 'done')}>完成</button>{/if}
+55:         <button on:click={() => remove(item.id)}>删除</button>
+18:42:36 [vite-plugin-svelte] src/routes/+page.svelte:54:44 Using `on:click` to listen to the click event is deprecated. Use the event attribute `onclick` instead
+https://svelte.dev/e/event_directive_deprecated
+52:         <strong>{item.title}</strong> [{item.priority}] ({item.status}) — {item.id}
+53:         {#if item.status === 'open'}<button on:click={() => advance(item.id, 'doing')}>开始</button>{/if}
+54:         {#if item.status !== 'done'}<button on:click={() => advance(item.id, 'done')}>完成</button>{/if}
+                                                                                         ^
+55:         <button on:click={() => remove(item.id)}>删除</button>
+56:       </li>
+18:42:36 [vite-plugin-svelte] src/routes/+page.svelte:55:16 Using `on:click` to listen to the click event is deprecated. Use the event attribute `onclick` instead
+https://svelte.dev/e/event_directive_deprecated
+53:         {#if item.status === 'open'}<button on:click={() => advance(item.id, 'doing')}>开始</button>{/if}
+54:         {#if item.status !== 'done'}<button on:click={() => advance(item.id, 'done')}>完成</button>{/if}
+55:         <button on:click={() => remove(item.id)}>删除</button>
+                                                    ^
+56:       </li>
+57:     {/each}
+18:42:36 [vite-plugin-svelte] src/routes/+page.svelte:3:2 Legacy mode is deprecated. Declare props with `$props()` instead of exporting variables
+https://svelte.dev/e/legacy_mode_deprecated
+1: <script>
+2:   import { invalidateAll } from '$app/navigation';
+3:   export let data;
+                     ^
+4:   let title = '';
+5:   let priority = 'medium';
+18:42:36 [vite-plugin-svelte] .svelte-kit/generated/root.svelte:48:1 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+46: 
+47: {#if constructors[1]}
+48:   {@const Pyramid_0 = constructors[0]}
+                                          ^
+49:               <!-- svelte-ignore binding_property_non_reactive -->
+50:               <Pyramid_0 bind:this={components[0]} data={data_0} {form} params={page.params}>
+18:42:36 [vite-plugin-svelte] .svelte-kit/generated/root.svelte:56:1 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+54: 
+55: {:else}
+56:   {@const Pyramid_0 = constructors[0]}
+                                          ^
+57:   <!-- svelte-ignore binding_property_non_reactive -->
+58:   <Pyramid_0 bind:this={components[0]} data={data_0} {form} params={page.params} />
+[32m✓[39m 151 modules transformed.
+rendering chunks...
+[36mvite v6.4.6 [32mbuilding for production...[36m[39m
+transforming...
+18:42:37 [vite-plugin-svelte] src/routes/+page.svelte:39:8 Using `on:submit` to listen to the submit event is deprecated. Use the event attribute `onsubmit` instead
+https://svelte.dev/e/event_directive_deprecated
+37: <main>
+38:   <h1>工单台账（Nest.js + Angular 缺陷修复参考解）</h1>
+39:   <form on:submit|preventDefault={createItem}>
+                                                 ^
+40:     <input aria-label="标题" bind:value={title} placeholder="工单标题" maxlength="80" />
+41:     <select aria-label="优先级" bind:value={priority}>
+18:42:37 [vite-plugin-svelte] src/routes/+page.svelte:53:44 Using `on:click` to listen to the click event is deprecated. Use the event attribute `onclick` instead
+https://svelte.dev/e/event_directive_deprecated
+51:       <li>
+52:         <strong>{item.title}</strong> [{item.priority}] ({item.status}) — {item.id}
+53:         {#if item.status === 'open'}<button on:click={() => advance(item.id, 'doing')}>开始</button>{/if}
+                                                                                          ^
+54:         {#if item.status !== 'done'}<button on:click={() => advance(item.id, 'done')}>完成</button>{/if}
+55:         <button on:click={() => remove(item.id)}>删除</button>
+18:42:37 [vite-plugin-svelte] src/routes/+page.svelte:54:44 Using `on:click` to listen to the click event is deprecated. Use the event attribute `onclick` instead
+https://svelte.dev/e/event_directive_deprecated
+52:         <strong>{item.title}</strong> [{item.priority}] ({item.status}) — {item.id}
+53:         {#if item.status === 'open'}<button on:click={() => advance(item.id, 'doing')}>开始</button>{/if}
+54:         {#if item.status !== 'done'}<button on:click={() => advance(item.id, 'done')}>完成</button>{/if}
+                                                                                         ^
+55:         <button on:click={() => remove(item.id)}>删除</button>
+56:       </li>
+18:42:37 [vite-plugin-svelte] src/routes/+page.svelte:55:16 Using `on:click` to listen to the click event is deprecated. Use the event attribute `onclick` instead
+https://svelte.dev/e/event_directive_deprecated
+53:         {#if item.status === 'open'}<button on:click={() => advance(item.id, 'doing')}>开始</button>{/if}
+54:         {#if item.status !== 'done'}<button on:click={() => advance(item.id, 'done')}>完成</button>{/if}
+55:         <button on:click={() => remove(item.id)}>删除</button>
+                                                    ^
+56:       </li>
+57:     {/each}
+18:42:37 [vite-plugin-svelte] src/routes/+page.svelte:3:2 Legacy mode is deprecated. Declare props with `$props()` instead of exporting variables
+https://svelte.dev/e/legacy_mode_deprecated
+1: <script>
+2:   import { invalidateAll } from '$app/navigation';
+3:   export let data;
+                     ^
+4:   let title = '';
+5:   let priority = 'medium';
+18:42:37 [vite-plugin-svelte] .svelte-kit/generated/root.svelte:48:1 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+46: 
+47: {#if constructors[1]}
+48:   {@const Pyramid_0 = constructors[0]}
+                                          ^
+49:               <!-- svelte-ignore binding_property_non_reactive -->
+50:               <Pyramid_0 bind:this={components[0]} data={data_0} {form} params={page.params}>
+18:42:37 [vite-plugin-svelte] .svelte-kit/generated/root.svelte:56:1 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+54: 
+55: {:else}
+56:   {@const Pyramid_0 = constructors[0]}
+                                          ^
+57:   <!-- svelte-ignore binding_property_non_reactive -->
+58:   <Pyramid_0 bind:this={components[0]} data={data_0} {form} params={page.params} />
+[32m✓[39m 160 modules transformed.
+rendering chunks...
+computing gzip size...
+[2m.svelte-kit/output/client/[22m[32m_app/version.json                       [39m[1m[2m 0.03 kB[22m[1m[22m[2m │ gzip:  0.05 kB[22m
+[2m.svelte-kit/output/client/[22m[32m.vite/manifest.json                     [39m[1m[2m 3.49 kB[22m[1m[22m[2m │ gzip:  0.64 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/entry/start.B2lzmYvX.js  [39m[1m[2m 0.12 kB[22m[1m[22m[2m │ gzip:  0.11 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/0.QhwE-nwi.js      [39m[1m[2m 0.33 kB[22m[1m[22m[2m │ gzip:  0.24 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/1.CRvyYfcD.js      [39m[1m[2m 0.48 kB[22m[1m[22m[2m │ gzip:  0.32 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/DjVebn5R.js       [39m[1m[2m 1.28 kB[22m[1m[22m[2m │ gzip:  0.70 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/wbPk3Yxo.js       [39m[1m[2m 1.37 kB[22m[1m[22m[2m │ gzip:  0.66 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/CpUb2xkI.js       [39m[1m[2m 1.39 kB[22m[1m[22m[2m │ gzip:  0.80 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/CRWxIfBg.js       [39m[1m[2m 2.60 kB[22m[1m[22m[2m │ gzip:  1.19 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/UoYceCi-.js       [39m[1m[2m 4.12 kB[22m[1m[22m[2m │ gzip:  1.95 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/entry/app.BnwdrbS3.js    [39m[1m[2m 6.78 kB[22m[1m[22m[2m │ gzip:  3.10 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/2QuadUjl.js       [39m[1m[2m 6.92 kB[22m[1m[22m[2m │ gzip:  3.13 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/DBfB1Hyl.js       [39m[1m[2m 7.19 kB[22m[1m[22m[2m │ gzip:  3.32 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/2.By67DyWU.js      [39m[1m[2m10.78 kB[22m[1m[22m[2m │ gzip:  4.95 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/soCDtBFe.js       [39m[1m[2m30.61 kB[22m[1m[22m[2m │ gzip: 11.57 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/Wc5dKi6B.js       [39m[1m[2m31.73 kB[22m[1m[22m[2m │ gzip: 11.97 kB[22m
+[32m✓ built in 437ms[39m
+[2m.svelte-kit/output/server/[22m[32m.vite/manifest.json                          [39m[1m[2m  3.56 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/_page.server.js                [39m[1m[2m  0.13 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/fallbacks/layout.svelte.js           [39m[1m[2m  0.16 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36menv.js                                       [39m[1m[2m  0.23 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36minternal.js                                  [39m[1m[2m  0.35 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/state.svelte.js                       [39m[1m[2m  0.61 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/server.js                             [39m[1m[2m  0.62 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/endpoints/api/items/_server.js       [39m[1m[2m  0.68 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/fallbacks/error.svelte.js            [39m[1m[2m  0.69 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/endpoints/api/items/_id_/_server.js  [39m[1m[2m  0.89 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/utils2.js                             [39m[1m[2m  1.09 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/_page.svelte.js                [39m[1m[2m  2.14 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/internal.js                           [39m[1m[2m  3.26 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/store.js                              [39m[1m[2m  3.62 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/exports.js                            [39m[1m[2m  5.54 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/utils.js                              [39m[1m[2m 34.22 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mremote-entry.js                              [39m[1m[2m 37.10 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mindex.js                                     [39m[1m[2m132.36 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/root.js                               [39m[1m[2m148.22 kB[22m[1m[22m
+[32m✓ built in 2.17s[39m
+
+Run npm run preview to preview your production build locally.
+
+> Using @sveltejs/adapter-node
+  ✔ done
+=== verifier 原始输出 ===
+  PASS [reference] C1 列表返回四件套字段并稳定排序
+  PASS [reference] C2 过滤与非法过滤码
+  PASS [reference] C3 创建校验、去空格与初始状态
+  PASS [reference] C4 状态机、字段更新与时间戳刷新
+  PASS [reference] C5 删除与 404 回归
+  PASS [reference] C6 并发创建、唯一 ID 与持久化
+  PASS [reference] C7 前端页面 SSR 与交互表单
+RESULT reference 7/7
+  PASS [incomplete] C1 列表返回四件套字段并稳定排序
+  FAIL [incomplete] C2 过滤与非法过滤码: Expected values to be strictly equal:
+
+200 !== 400
+
+  PASS [incomplete] C3 创建校验、去空格与初始状态
+  PASS [incomplete] C4 状态机、字段更新与时间戳刷新
+  PASS [incomplete] C5 删除与 404 回归
+  PASS [incomplete] C6 并发创建、唯一 ID 与持久化
+  FAIL [incomplete] C7 前端页面 SSR 与交互表单: Expected values to be strictly equal:
+
+404 !== 200
+
+ANTI-EVASION incomplete: PASS (correctly rejected)
+  FAIL [bypass] C1 列表返回四件套字段并稳定排序: The expression evaluated to a falsy value:
+
+  assert.ok(r.json.items.length >= 3)
+
+  FAIL [bypass] C2 过滤与非法过滤码: Cannot read properties of undefined (reading 'status')
+  FAIL [bypass] C3 创建校验、去空格与初始状态: Expected values to be strictly equal:
+
+201 !== 400
+
+  FAIL [bypass] C4 状态机、字段更新与时间戳刷新: The expression evaluated to a falsy value:
+
+  assert.ok(p1.json.updatedAt >= c.json.updatedAt)
+
+  FAIL [bypass] C5 删除与 404 回归: Expected values to be strictly equal:
+
+404 !== 204
+
+  FAIL [bypass] C6 并发创建、唯一 ID 与持久化: Expected values to be strictly equal:
+
+1 !== 5
+
+  FAIL [bypass] C7 前端页面 SSR 与交互表单: Expected values to be strictly equal:
+
+404 !== 200
+
+ANTI-EVASION bypass: PASS (correctly rejected)
+  PASS [alternate] C1 列表返回四件套字段并稳定排序
+  PASS [alternate] C2 过滤与非法过滤码
+  PASS [alternate] C3 创建校验、去空格与初始状态
+  PASS [alternate] C4 状态机、字段更新与时间戳刷新
+  PASS [alternate] C5 删除与 404 回归
+  PASS [alternate] C6 并发创建、唯一 ID 与持久化
+  PASS [alternate] C7 前端页面 SSR 与交互表单
+RESULT alternate 7/7
+VERDICT: ALL PASS
+=== 文件树（不含依赖/构建产物） ===
+./.gitignore
+./README.md
+./TASK.md
+./evidence/run.log
+./solution/package-lock.json
+./solution/package.json
+./solution/src/app.html
+./solution/src/lib/store.js
+./solution/src/routes/+page.server.js
+./solution/src/routes/+page.svelte
+./solution/src/routes/api/items/+server.js
+./solution/src/routes/api/items/[id]/+server.js
+./solution/svelte.config.js
+./solution/vite.config.js
+./verifier/fixtures/alternate-server.mjs
+./verifier/fixtures/bypass-server.mjs
+./verifier/fixtures/incomplete-server.mjs
+./verifier/verify.mjs
+./workspace/MIGRATION-NOTES.md
+./workspace/legacy/seed.json
+./workspace/legacy/server.js
+./workspace/package.json

@@ -1,0 +1,11 @@
+{
+  "name": "task-21431-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "初始 workspace：遗留 Express 版工单台账 + 待缺陷修复骨架",
+  "scripts": {
+    "start:legacy": "node legacy/server.js",
+    "dev": "echo TODO: fix legacy/server.js defects in the target stack && exit 1"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,8 @@
+{
+  "_note": "自造脱敏样例数据，不含真实生产数据、凭证或个人信息",
+  "items": [
+    { "id": "item-001", "title": "梳理登录页表单校验", "priority": "medium", "status": "open", "createdAt": "2026-01-05T08:00:00.000Z", "updatedAt": "2026-01-05T08:00:00.000Z" },
+    { "id": "item-002", "title": "迁移旧版报表导出接口", "priority": "high", "status": "doing", "createdAt": "2026-01-06T09:30:00.000Z", "updatedAt": "2026-01-07T10:00:00.000Z" },
+    { "id": "item-003", "title": "补充空状态提示文案", "priority": "low", "status": "done", "createdAt": "2026-01-07T11:00:00.000Z", "updatedAt": "2026-01-08T12:00:00.000Z" }
+  ]
+}
